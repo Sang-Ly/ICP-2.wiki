@@ -2,8 +2,11 @@ ICP 2 - part 1, 2, bonus
 
 ### ICP 2 - Heartbeat monitor
 [Video Link](https://youtu.be/M0gufBNDQhQ)  
-[Source Code](https://github.com/Sang-Ly/ICP-2/blob/master/ICP%202%20-%20Part%201)  
-[Source Code](https://github.com/Sang-Ly/ICP-2/blob/master/ICP%202%20-%20Part%201)  
+ICP 2 - Part 1
+[Source Code](https://github.com/Sang-Ly/ICP-2/blob/master/ICP%202%20-%20Part%201)
+
+ICP 2 - Part 2  
+[Source Code](https://github.com/Sang-Ly/ICP-2/blob/master/ICP%202%20-%20Part%202)  
 [Source Code](https://github.com/Sang-Ly/ICP-2/blob/master/ICP%202%20-%20Part%201)  
 
 ### Guidelines
